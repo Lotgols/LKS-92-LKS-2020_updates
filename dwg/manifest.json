@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "sequence": 1796580145,
-  "issued": "2026-12-06T18:02:25Z",
-  "expires": "2027-12-06T18:02:25Z",
+  "sequence": 1797169161,
+  "issued": "2026-12-13T13:39:21Z",
+  "expires": "2027-12-13T13:39:21Z",
   "app": {
-    "version": "0.10.15",
-    "file": "LKS92-LKS2020_DWG_Converter_v0.10.15-b94.4fed45e.zip",
-    "url": "https://github.com/Lotgols/LKS-92-LKS-2020_updates/releases/download/dwg-v0.10.15/LKS92-LKS2020_DWG_Converter_v0.10.15-b94.4fed45e.zip",
-    "size": 55533218,
-    "sha256": "49eb53cb6345275358d3ba7e82ce855376472f65b1081a1a53777908247b1f97",
-    "notes": "LKS-92 ↔ LKS-2020 DWG v0.10.15"
+    "version": "0.10.16",
+    "file": "LKS92-LKS2020_DWG_Converter_v0.10.16-b96.7373e05.zip",
+    "url": "https://github.com/Lotgols/LKS-92-LKS-2020_updates/releases/download/dwg-v0.10.16/LKS92-LKS2020_DWG_Converter_v0.10.16-b96.7373e05.zip",
+    "size": 55536652,
+    "sha256": "e56a1dc6ee997a59f2a0a5704b79e31710959bf1665f12185df1ee39e7074b53",
+    "notes": "LKS-92 ↔ LKS-2020 DWG v0.10.16"
   }
 }
